@@ -1,5 +1,13 @@
 # Viral-Read-Detection
-using INVADEseq to detect viral reads from scRNA-seq data
+This repository contains the code for detecting viral reads from single-cell RNA sequencing (scRNA-seq) data using an adapted INVADEseq pipeline, as described in: [Detection of hepatitis B virus mRNA from single cell RNA sequencing data without prior knowledge](https://doi.org/10.1371/journal.pone.0314060)
+
+This is ideal if you are working with poly-A capture based systems and want to screen for viral mRNA with poly-A. All non poly-A RNA will depend on aspecific capture, and detection will be poor.  
+
+Van Renne & Vanwolleghem, *PLOS ONE* (2025), 20(2), e0314060.
+<img width="559" height="639" alt="image" src="https://github.com/user-attachments/assets/61a928b3-3de4-4133-98d8-addc4f64692c" />
+
+ 
+
 
 ### run_cellranger.pbs
 code to obtain cellranger output files for a sample starting from the .fastq sequencing files
@@ -22,3 +30,4 @@ Code to reproduce the seurat object. The processed seurat object can be download
 
 # Reference
 When using this code, please cite Van Renne et al. 2025 PLoS One [PMID: 39932940] and the INVADEseq authors: Galeano-Niño et al., 2022 Nature. 
+
